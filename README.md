@@ -83,6 +83,8 @@ npm run dev
 
 前端默认访问 `http://localhost:9090`，页面地址为 `http://localhost:5173`。
 
+前端采用面向视频分析工作台的 Soft UI 视觉系统。设计令牌、组件状态、响应式规则和新增功能检查清单见 [前端 Soft UI 设计与开发规范](./docs/前端Soft-UI设计与开发规范.md)。新增页面或组件前应先阅读该文档，避免引入与现有主题冲突的颜色、阴影和交互规则。
+
 GitHub 提交、本地 Compose 构建、Docker Hub/GHCR 镜像发布和服务器更新的完整命令见 [GitHub 与 Docker 发布指南](./docs/GitHub与Docker发布指南.md)。
 
 ## 本地后端开发

@@ -36,7 +36,7 @@
 
     <main class="main-container">
       <section class="hero-section">
-        <h1 class="slogan-main">SeeIt AI</h1>
+        <h1 class="slogan-main"><span>SeeIt</span><strong>AI</strong></h1>
         <p class="slogan-sub">视频内容工作台</p>
 
         <div class="source-switch" role="tablist" aria-label="视频来源">
